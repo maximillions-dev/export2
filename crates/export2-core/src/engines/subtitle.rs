@@ -459,7 +459,7 @@ fn parse_vtt(text: &str) -> SubtitleDoc {
     for (idx, block) in normalized.split("\n\n").enumerate() {
         let trimmed = block.trim();
         let keyword = trimmed.split([' ', '\t', '\n']).next().unwrap_or_default();
-        if trimmed.is_empty() || (idx == 0 && keyword == "WEBVTT") || keyword == "NOTE" {
+        if trimmed.is_empty() || (idx == 0 && keyword == "WEBVTT") {
             continue;
         }
         let lines: Vec<&str> = trimmed.lines().collect();

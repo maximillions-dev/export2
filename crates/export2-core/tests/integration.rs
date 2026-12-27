@@ -1460,6 +1460,9 @@ fn tear_round6_security_regressions() {
 fn vtt_keyword_prefix_cues() {
     for id in [
         "NOTEBOOK-1",
+        "NOTE",
+        "NOTE 1",
+        "NOTE\t1",
         "STYLE-1",
         "REGION-1",
         "WEBVTT-1",
